@@ -1,0 +1,62 @@
+{
+  "id": "ruihe-desktop-light",
+  "label": "瑞鹤图 · 宋青真迹（浅色宣纸）",
+  "mode": "light",
+  "seeds": {
+    "background": "#EBF2F0",
+    "foreground": "#192B2C",
+    "primary": "#2D6B70",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1E5B52",
+    "sidebar": "#F4F8F6AE",
+    "card": "#FFFFFFB8",
+    "homeGlow": "#FFFFFF34",
+    "border": "#19363A20",
+    "cardBorder": "#FFFFFF7A",
+    "link": "#1E5E7A",
+    "success": "#1E6B52",
+    "warning": "#9A6418",
+    "error": "#B53838",
+    "sidebarStrong": "#F2F7F5EA",
+    "cardStrong": "#FFFFFFEE",
+    "borderStrong": "#19363A38",
+    "cardBorderStrong": "#FFFFFFB2"
+  },
+  "syntax": {
+    "comment": "#5B7274",
+    "punctuation": "#4B6264",
+    "property": "#7B5218",
+    "deleted": "#B53838",
+    "inserted": "#1E6B52",
+    "tag": "#A83B3E",
+    "constant": "#8B5416",
+    "number": "#8B5416",
+    "string": "#1E694E",
+    "attrName": "#7B5218",
+    "builtin": "#1E5C78",
+    "operator": "#465D60",
+    "variable": "#1B2D30",
+    "attrValue": "#1E694E",
+    "keyword": "#9E343B",
+    "function": "#1B5676",
+    "className": "#7A4E1A",
+    "regex": "#6D4478"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-ruihe-desktop.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-ruihe-desktop.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-ruihe.svg",
+      "rendering": "auto",
+      "opacity": 0.8
+    }
+  }
+}
