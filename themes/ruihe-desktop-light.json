@@ -23,7 +23,7 @@
     "cardBorderStrong": "#FFFFFFB2"
   },
   "syntax": {
-    "comment": "#5B7274",
+    "comment": "#4C6365",
     "punctuation": "#4B6264",
     "property": "#7B5218",
     "deleted": "#B53838",
@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/ruihe-desktop-anim.webp",
+      "src": "assets/home-ruihe-desktop.svg",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/ruihe-desktop-anim.webp",
+      "src": "assets/home-ruihe-desktop.svg",
       "rendering": "auto",
       "opacity": 0.58
     },

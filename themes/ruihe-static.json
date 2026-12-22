@@ -1,0 +1,62 @@
+{
+  "id": "ruihe-static",
+  "label": "瑞鹤图 · 静雅原绢",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A3031",
+    "foreground": "#F5F2E8",
+    "primary": "#E3C47F",
+    "primaryForeground": "#162828",
+    "codeForeground": "#9AD8C4",
+    "sidebar": "#132425",
+    "card": "#1B3334",
+    "homeGlow": "#CBEBE526",
+    "border": "#E9EFEA24",
+    "cardBorder": "#F2E6C838",
+    "link": "#8FD1E8",
+    "success": "#7DD0AC",
+    "warning": "#E8C882",
+    "error": "#EE8A82",
+    "sidebarStrong": "#0F1D1E",
+    "cardStrong": "#182D2E",
+    "borderStrong": "#E9EFEA42",
+    "cardBorderStrong": "#F2E6C856"
+  },
+  "syntax": {
+    "comment": "#90B0B0",
+    "punctuation": "#B2C7C6",
+    "property": "#E8D2A0",
+    "deleted": "#EE8A82",
+    "inserted": "#7DD0AC",
+    "tag": "#EE9A92",
+    "constant": "#E8C882",
+    "number": "#E8C882",
+    "string": "#92D6B8",
+    "attrName": "#E8D2A0",
+    "builtin": "#8ECDE8",
+    "operator": "#C8DAD9",
+    "variable": "#F5F2E8",
+    "attrValue": "#92D6B8",
+    "keyword": "#F0A49C",
+    "function": "#8FD1E8",
+    "className": "#EED498",
+    "regex": "#D2B6E4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-ruihe-static.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/home-ruihe-static.webp",
+      "rendering": "auto",
+      "opacity": 0.68
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-ruihe.svg",
+      "rendering": "auto",
+      "opacity": 0.85
+    }
+  }
+}

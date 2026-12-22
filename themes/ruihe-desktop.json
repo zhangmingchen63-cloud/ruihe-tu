@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/ruihe-desktop-anim.webp",
+      "src": "assets/home-ruihe-desktop.svg",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/ruihe-desktop-anim.webp",
+      "src": "assets/home-ruihe-desktop.svg",
       "rendering": "auto",
       "opacity": 0.72
     },
