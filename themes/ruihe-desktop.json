@@ -44,14 +44,14 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-ruihe-desktop.svg",
+      "src": "assets/ruihe-desktop-anim.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/chat-ruihe-desktop.svg",
+      "src": "assets/ruihe-desktop-anim.webp",
       "rendering": "auto",
-      "opacity": 0.94
+      "opacity": 0.72
     },
     "chatColumn": {
       "src": "assets/chat-column-ruihe.svg",
