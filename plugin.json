@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "ruihe-tu",
   "displayName": "瑞鹤图 · 宋青真迹",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "北宋宋徽宗《瑞鹤图》辽博原绢动态主题：保留原画碳墨天青与静态金色祥云，殿后稀疏流云极慢漂移，18 只精抠飞鹤顺喙滑翔错峰隐现，内置暗色高透与浅色宣纸双配色。",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
